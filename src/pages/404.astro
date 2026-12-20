@@ -1,0 +1,11 @@
+---
+import MainGridLayout from "../layouts/MainGridLayout.astro";
+import { url } from "../utils/url-utils";
+---
+<MainGridLayout title="404 Not Found" description="ページが見つかりませんでした">
+    <div class="card-base px-9 py-12 flex flex-col items-center gap-4 text-center">
+        <div class="text-6xl font-bold text-[var(--primary)]">404</div>
+        <p class="text-black/75 dark:text-white/75">お探しのページは見つかりませんでした。</p>
+        <a href={url("/archive/")} class="btn-regular rounded-lg px-4 py-2">記事一覧へ</a>
+    </div>
+</MainGridLayout>
