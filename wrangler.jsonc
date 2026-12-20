@@ -1,0 +1,10 @@
+// Cloudflare Workers（静的アセット配信）用の設定
+// `pnpm build` の出力 dist/ をそのまま配信する。public/_redirects もここで有効になる。
+{
+	"name": "blog",
+	"compatibility_date": "2025-12-01",
+	"assets": {
+		"directory": "./dist",
+		"not_found_handling": "404-page"
+	}
+}

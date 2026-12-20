@@ -1,0 +1,25 @@
+# Jekyll 時代の URL から Fuwari の URL への恒久リダイレクト（Cloudflare 用）
+# 形式: <旧パス> <新パス> <ステータス>
+
+# 記事
+/misc/2020/11/03/first-post.html /posts/first-post/ 301
+/it/2020/11/07/slack-post-as-task.html /posts/slack-post-as-task/ 301
+/it/2020/12/07/google-beyondcorp-remote-access.html /posts/google-beyondcorp-remote-access/ 301
+/misc/2020/12/31/look-back-2020.html /posts/look-back-2020/ 301
+/it/2021/01/03/zoom-license-switcher.html /posts/zoom-license-switcher/ 301
+/it/2021/06/02/company-regulation.html /posts/company-regulation/ 301
+/misc/2021/12/27/look-back-2021.html /posts/look-back-2021/ 301
+/it/2022/12/05/google-workspace-dlp.html /posts/google-workspace-dlp/ 301
+/it/2023/12/10/corporate-engineering-with-generative-ai.html /posts/corporate-engineering-with-generative-ai/ 301
+/it/2024/12/12/data-quality-management.html /posts/data-quality-management/ 301
+/it/2025/12/15/bigquery-ml-dbt.html /posts/bigquery-ml-dbt/ 301
+/it/2026/12/15/saas-is-dead-to-business.html /posts/saas-is-dead-to-business/ 301
+
+# 固定ページ・一覧・フィード
+/about.html /about/ 301
+/archives.html /archive/ 301
+/categories.html /archive/ 301
+/tags.html /archive/ 301
+/page2/ /archive/ 301
+/page3/ /archive/ 301
+/feed.xml /rss.xml 301
