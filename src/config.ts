@@ -49,7 +49,7 @@ export const navBarConfig: NavBarConfig = {
 };
 
 export const profileConfig: ProfileConfig = {
-	avatar: "https://github.com/TaketoWakabayashi.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
+	avatar: "assets/images/avatar.jpg", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
 	name: "Taketo Wakabayashi",
 	bio: "SE、ITコンサル、事業会社のIT部門と、様々な立場でITの利活用を推進しています",
 	links: [

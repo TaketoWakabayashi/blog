@@ -22,6 +22,7 @@ import { GithubCardComponent } from "./src/plugins/rehype-component-github-card.
 import { parseDirectiveNode } from "./src/plugins/remark-directive-rehype.js";
 import { remarkExcerpt } from "./src/plugins/remark-excerpt.js";
 import { remarkReadingTime } from "./src/plugins/remark-reading-time.mjs";
+import { offlineIcons } from "./src/plugins/vite-offline-icons.mjs";
 import { pluginCustomCopyButton } from "./src/plugins/expressive-code/custom-copy-button.js";
 
 // https://astro.build/config
@@ -154,6 +155,17 @@ export default defineConfig({
 		],
 	},
 	vite: {
+		plugins: [
+			// Svelte 部品のアイコンをビルド時に同梱し、表示時の api.iconify.design への問い合わせをなくす
+			offlineIcons([
+				"material-symbols:search",
+				"material-symbols:wb-sunny-outline-rounded",
+				"material-symbols:dark-mode-outline-rounded",
+				"material-symbols:radio-button-partial-outline",
+				"fa6-solid:chevron-right",
+				"fa6-solid:arrow-rotate-left",
+			]),
+		],
 		build: {
 			rollupOptions: {
 				onwarn(warning, warn) {
