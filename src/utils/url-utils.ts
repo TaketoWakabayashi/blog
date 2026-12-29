@@ -39,6 +39,11 @@ export function getDir(path: string): string {
 	return path.substring(0, lastSlashIndex + 1);
 }
 
+/** 記事ファイルのあるディレクトリを src/ からの相対パスで返す（カバー画像の相対パス解決に使う） */
+export function getEntryDir(filePath: string | undefined): string {
+	return getDir(filePath ?? "").replace(/^src\//, "");
+}
+
 export function url(path: string) {
 	return joinUrl("", import.meta.env.BASE_URL, path);
 }
