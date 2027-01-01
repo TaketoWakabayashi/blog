@@ -7,6 +7,11 @@
 		"directory": "./dist",
 		"not_found_handling": "404-page"
 	},
+	// 本番はカスタムドメイン（blog.t-wakabayashi.com）だけで公開する。
+	// ダッシュボードで無効にしても、ここで指定しないと次のデプロイで有効に戻る
+	"workers_dev": false,
+	// PR プレビュー用の workers.dev URL は残す
+	"preview_urls": true,
 	// PR ブランチのプレビュー（npx wrangler preview）に必須。個別の設定がなければ空でよい
 	"previews": {}
 }
